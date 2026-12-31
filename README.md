@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo [Alan Fontenele Véras](https://www.linkedin.com/in/alan-f-a118a4125/), tenho 23 anos e sou estudante de Ciência da Computação na UnB. Sou apaixonado por programação e tecnologia, com experiência em diversas linguagens, como Python, C++, Java, JavaScript e SQL. Busco me aprofundar cada vez mais na área, desenvolvendo projetos completos e desafiadores. Além da programação, tenho grande interesse em ensino, robótica e educação. Estou sempre em busca de novos desafios para aprimorar minhas habilidades e crescer profissionalmente.
+Alan Véras, 25 anos, formado pela UnB. Desenvolvedor com experiência em Python, C++, Java, JavaScript e SQL, apaixonado por tecnologia, ensino e robótica. Em busca constante de projetos desafiadores para evoluir na área.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/alan-f-a118a4125/" target="_blank">
